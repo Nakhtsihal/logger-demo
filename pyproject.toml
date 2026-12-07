@@ -1,0 +1,12 @@
+[project]
+name = "logger-demo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "simple-logger",
+]
+
+[tool.uv.sources]
+simple-logger = { git = "https://github.com/Nakhtsihal/simple-logger.git", subdirectory = "src/simple_logger" }
