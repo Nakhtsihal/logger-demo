@@ -5,8 +5,14 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "prometheus-client>=0.26.0",
     "simple-logger",
 ]
 
 [tool.uv.sources]
 simple-logger = { git = "https://github.com/Nakhtsihal/simple-logger.git", subdirectory = "src/simple_logger" }
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
